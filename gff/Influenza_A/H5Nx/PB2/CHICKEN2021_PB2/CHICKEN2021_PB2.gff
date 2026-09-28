@@ -1,0 +1,5 @@
+##gff-version 3
+##sequence-region CHICKEN2021_PB2 1 2316
+CHICKEN2021_PB2	.	region	1	2316	.	+	.	ID=CHICKEN2021_PB2:1..2316;Name=1;gbkey=Src;mol_type=viral cRNA;strain=A/chicken/NL/FAV-0033/2021
+CHICKEN2021_PB2	.	gene	16	2295	.	+	.	ID=gene-CHICKEN2021_s1gp1;Name=PB2;gbkey=Gene;gene=PB2;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s1gp1
+CHICKEN2021_PB2	.	CDS	16	2295	.	+	0	ID=cds-CHICKEN2021_PB2_p1;Parent=gene-CHICKEN2021_s1gp1;Name=CHICKEN2021_PB2_p1;gbkey=CDS;gene=PB2;locus_tag=CHICKEN2021_s1gp1;product=polymerase PB2;protein_id=CHICKEN2021_PB2_p1

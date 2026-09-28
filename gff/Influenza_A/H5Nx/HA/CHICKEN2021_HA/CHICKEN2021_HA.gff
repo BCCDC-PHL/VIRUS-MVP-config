@@ -1,0 +1,9 @@
+##gff-version 3
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=93838
+##sequence-region CHICKEN2021_HA 1 1776
+CHICKEN2021_HA	.	region	1	1776	.	+	.	ID=CHICKEN2021_HA:1..1776;Name=4;gbkey=Src;mol_type=viral cRNA;strain=A/chicken/NL/FAV-0033/2021
+CHICKEN2021_HA	.	gene	29	1732	.	+	.	ID=gene-CHICKEN2021_s4gp1;Name=HA;gbkey=Gene;gene=HA;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s4gp1
+CHICKEN2021_HA	.	CDS	29	1732	.	+	0	ID=cds-CHICKEN2021_HA_p1;Parent=gene-CHICKEN2021_s4gp1;Name=CHICKEN2021_HA_p1;gbkey=CDS;gene=HA;locus_tag=CHICKEN2021_s4gp1;product=hemagglutinin;protein_id=CHICKEN2021_HA_p1
+CHICKEN2021_HA	.	signal_peptide_region_of_CDS	29	76	.	+	.	ID=sigpep-CHICKEN2021_HA_p1;Parent=cds-CHICKEN2021_HA_p1;gbkey=Prot
+CHICKEN2021_HA	.	mature_protein_region_of_CDS	77	1063	.	+	.	ID=matpep-CHICKEN2021_HA_p1-1;Parent=cds-CHICKEN2021_HA_p1;gbkey=Prot;product=HA1
+CHICKEN2021_HA	.	mature_protein_region_of_CDS	1064	1729	.	+	.	ID=matpep-CHICKEN2021_HA_p1-2;Parent=cds-CHICKEN2021_HA_p1;gbkey=Prot;product=HA2

@@ -1,0 +1,5 @@
+##gff-version 3
+##sequence-region CHICKEN2021_NA 1 1433
+CHICKEN2021_NA	.	region	1	1433	.	+	.	ID=CHICKEN2021_NA:1..1433;Name=6;gbkey=Src;mol_type=viral cRNA;strain=A/chicken/NL/FAV-0033/2021
+CHICKEN2021_NA	.	gene	9	1418	.	+	.	ID=gene-CHICKEN2021_s6gp1;Name=NA;gbkey=Gene;gene=NA;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s6gp1
+CHICKEN2021_NA	.	CDS	9	1418	.	+	0	ID=cds-CHICKEN2021_NA_p1;Parent=gene-CHICKEN2021_s6gp1;Name=CHICKEN2021_NA_p1;gbkey=CDS;gene=NA;locus_tag=CHICKEN2021_s6gp1;product=neuraminidase;protein_id=CHICKEN2021_NA_p1

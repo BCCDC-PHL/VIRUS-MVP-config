@@ -1,0 +1,8 @@
+##gff-version 3
+##sequence-region CHICKEN2021_M 1 1002
+CHICKEN2021_M	.	region	1	1002	.	+	.	ID=CHICKEN2021_M:1..1002;Name=7;gbkey=Src;mol_type=viral cRNA;strain=A/chicken/NL/FAV-0033/2021
+CHICKEN2021_M	.	gene	14	995	.	+	.	ID=gene-CHICKEN2021_s7gp1;Name=M2;gbkey=Gene;gene=M2;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s7gp1
+CHICKEN2021_M	.	CDS	14	39	.	+	0	ID=cds-CHICKEN2021_M2_p1;Parent=gene-CHICKEN2021_s7gp1;Name=CHICKEN2021_M2_p1;gbkey=CDS;gene=M2;locus_tag=CHICKEN2021_s7gp1;product=matrix protein 2;protein_id=CHICKEN2021_M2_p1
+CHICKEN2021_M	.	CDS	728	995	.	+	1	ID=cds-CHICKEN2021_M2_p1;Parent=gene-CHICKEN2021_s7gp1;Name=CHICKEN2021_M2_p1;gbkey=CDS;gene=M2;locus_tag=CHICKEN2021_s7gp1;product=matrix protein 2;protein_id=CHICKEN2021_M2_p1
+CHICKEN2021_M	.	gene	14	772	.	+	.	ID=gene-CHICKEN2021_s7gp2;Name=M1;gbkey=Gene;gene=M1;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s7gp2
+CHICKEN2021_M	.	CDS	14	772	.	+	0	ID=cds-CHICKEN2021_M1_p1;Parent=gene-CHICKEN2021_s7gp2;Name=CHICKEN2021_M1_p1;gbkey=CDS;gene=M1;locus_tag=CHICKEN2021_s7gp2;product=matrix protein 1;protein_id=CHICKEN2021_M1_p1

@@ -1,0 +1,5 @@
+##gff-version 3
+##sequence-region CHICKEN2021_NP 1 1540
+CHICKEN2021_NP	.	region	1	1540	.	+	.	ID=CHICKEN2021_NP:1..1540;Name=5;gbkey=Src;mol_type=viral cRNA;strain=A/chicken/NL/FAV-0033/2021
+CHICKEN2021_NP	.	gene	34	1530	.	+	.	ID=gene-CHICKEN2021_s5gp1;Name=NP;gbkey=Gene;gene=NP;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s5gp1
+CHICKEN2021_NP	.	CDS	34	1530	.	+	0	ID=cds-CHICKEN2021_NP_p1;Parent=gene-CHICKEN2021_s5gp1;Name=CHICKEN2021_NP_p1;gbkey=CDS;gene=NP;locus_tag=CHICKEN2021_s5gp1;product=nucleocapsid protein;protein_id=CHICKEN2021_NP_p1

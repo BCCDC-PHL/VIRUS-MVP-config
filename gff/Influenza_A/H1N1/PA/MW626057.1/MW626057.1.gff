@@ -1,0 +1,12 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region MW626057.1 1 2208
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320
+MW626057.1	Genbank	region	1	2208	.	+	.	ID=MW626057.1:1..2208;Dbxref=taxon:11320;Name=3;collection-date=19-Dec-2019;country=USA: Wisconsin;gbkey=Src;mol_type=viral cRNA;nat-host=Homo sapiens;note=passage details:C2S1 (2020-05-15);segment=3;serotype=H1N1;strain=A/Wisconsin/588/2019
+MW626057.1	Genbank	gene	13	2163	.	+	.	ID=gene-PA;Name=PA;gbkey=Gene;gene=PA;gene_biotype=protein_coding
+MW626057.1	Genbank	CDS	13	2163	.	+	0	ID=cds-QRV63258.1;Parent=gene-PA;Dbxref=NCBI_GP:QRV63258.1;Name=QRV63258.1;gbkey=CDS;gene=PA;product=polymerase PA;protein_id=QRV63258.1
+MW626057.1	Genbank	gene	13	712	.	+	.	ID=gene-PA-X;Name=PA-X;gbkey=Gene;gene=PA-X;gene_biotype=protein_coding
+MW626057.1	Genbank	CDS	13	582	.	+	0	ID=cds-QRV63259.1;Parent=gene-PA-X;Dbxref=NCBI_GP:QRV63259.1;Name=QRV63259.1;exception=ribosomal slippage;gbkey=CDS;gene=PA-X;product=PA-X protein;protein_id=QRV63259.1
+MW626057.1	Genbank	CDS	584	712	.	+	0	ID=cds-QRV63259.1;Parent=gene-PA-X;Dbxref=NCBI_GP:QRV63259.1;Name=QRV63259.1;exception=ribosomal slippage;gbkey=CDS;gene=PA-X;product=PA-X protein;protein_id=QRV63259.1
+

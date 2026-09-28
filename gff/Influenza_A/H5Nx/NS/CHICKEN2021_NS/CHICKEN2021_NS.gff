@@ -1,0 +1,8 @@
+##gff-version 3
+##sequence-region CHICKEN2021_NS 1 865
+CHICKEN2021_NS	.	region	1	865	.	+	.	ID=CHICKEN2021_NS:1..865;Name=8;gbkey=Src;mol_type=viral cRNA;strain=A/chicken/NL/FAV-0033/2021
+CHICKEN2021_NS	.	gene	15	852	.	+	.	ID=gene-CHICKEN2021_s8gp1;Name=NEP;gbkey=Gene;gene=NEP;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s8gp1
+CHICKEN2021_NS	.	CDS	15	44	.	+	0	ID=cds-CHICKEN2021_NEP_p1;Parent=gene-CHICKEN2021_s8gp1;Name=CHICKEN2021_NEP_p1;gbkey=CDS;gene=NEP;locus_tag=CHICKEN2021_s8gp1;product=nuclear export protein;protein_id=CHICKEN2021_NEP_p1
+CHICKEN2021_NS	.	CDS	517	852	.	+	0	ID=cds-CHICKEN2021_NEP_p1;Parent=gene-CHICKEN2021_s8gp1;Name=CHICKEN2021_NEP_p1;gbkey=CDS;gene=NEP;locus_tag=CHICKEN2021_s8gp1;product=nuclear export protein;protein_id=CHICKEN2021_NEP_p1
+CHICKEN2021_NS	.	gene	15	707	.	+	.	ID=gene-CHICKEN2021_s8gp2;Name=NS1;gbkey=Gene;gene=NS1;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s8gp2
+CHICKEN2021_NS	.	CDS	15	707	.	+	0	ID=cds-CHICKEN2021_NS1_p1;Parent=gene-CHICKEN2021_s8gp2;Name=CHICKEN2021_NS1_p1;gbkey=CDS;gene=NS1;locus_tag=CHICKEN2021_s8gp2;product=nonstructural protein 1;protein_id=CHICKEN2021_NS1_p1

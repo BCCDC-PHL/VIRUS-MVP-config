@@ -50,7 +50,7 @@
         "protein_alias": [
             "NS2"
         ],
-        "color": "rgba(217, 173, 60, 1)"
+        "color": "rgb(217, 173, 61)"
     },
     "NS2_1": {
         "type": "CDS",
@@ -71,7 +71,7 @@
         "protein_alias": [
             "NS2"
         ],
-        "color": "rgba(217, 173, 60, 1)"
+        "color": "rgb(80, 151, 186)"
     },
     "gene-UJ99_s8gp2": {
         "type": "gene",

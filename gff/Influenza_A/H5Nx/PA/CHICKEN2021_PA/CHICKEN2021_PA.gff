@@ -1,0 +1,8 @@
+##gff-version 3
+##sequence-region CHICKEN2021_PA 1 2208
+CHICKEN2021_PA	.	region	1	2208	.	+	.	ID=CHICKEN2021_PA:1..2208;Name=3;gbkey=Src;mol_type=viral cRNA;strain=A/chicken/NL/FAV-0033/2021
+CHICKEN2021_PA	.	gene	13	2163	.	+	.	ID=gene-CHICKEN2021_s3gp1;Name=PA;gbkey=Gene;gene=PA;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s3gp1
+CHICKEN2021_PA	.	CDS	13	2163	.	+	0	ID=cds-CHICKEN2021_PA_p1;Parent=gene-CHICKEN2021_s3gp1;Name=CHICKEN2021_PA_p1;gbkey=CDS;gene=PA;locus_tag=CHICKEN2021_s3gp1;product=polymerase PA;protein_id=CHICKEN2021_PA_p1
+CHICKEN2021_PA	.	gene	13	772	.	+	.	ID=gene-CHICKEN2021_s3gp2;Name=PA-X;gbkey=Gene;gene=PA-X;gene_biotype=protein_coding;locus_tag=CHICKEN2021_s3gp2
+CHICKEN2021_PA	.	CDS	13	582	.	+	0	ID=cds-CHICKEN2021_PA-X_p1;Parent=gene-CHICKEN2021_s3gp2;Name=CHICKEN2021_PA-X_p1;gbkey=CDS;gene=PA-X;locus_tag=CHICKEN2021_s3gp2;product=PA-X protein;protein_id=CHICKEN2021_PA-X_p1;exception=ribosomal slippage
+CHICKEN2021_PA	.	CDS	584	772	.	+	0	ID=cds-CHICKEN2021_PA-X_p1;Parent=gene-CHICKEN2021_s3gp2;Name=CHICKEN2021_PA-X_p1;gbkey=CDS;gene=PA-X;locus_tag=CHICKEN2021_s3gp2;product=PA-X protein;protein_id=CHICKEN2021_PA-X_p1;exception=ribosomal slippage
