@@ -1,0 +1,9 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region PV312106.1 1 1410
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320
+PV312106.1	Genbank	region	1	1410	.	+	.	ID=PV312106.1:1..1410;Dbxref=taxon:11320;Name=6;collection-date=2021-11-15;country=Canada: NL;gbkey=Src;isolate=FAV-0033-1-2021;isolation-source=swab;mol_type=viral cRNA;nat-host=Fancy Chicken;segment=6;serotype=H5N1;strain=A/Fancy chicken/NL/FAV-0033-1-2021/2021
+PV312106.1	Genbank	gene	1	1410	.	+	.	ID=gene-NA;Name=NA;gbkey=Gene;gene=NA;gene_biotype=protein_coding
+PV312106.1	Genbank	CDS	1	1410	.	+	0	ID=cds-XQD89246.1;Parent=gene-NA;Dbxref=NCBI_GP:XQD89246.1;Name=XQD89246.1;gbkey=CDS;gene=NA;product=neuraminidase;protein_id=XQD89246.1
+

@@ -1,0 +1,54 @@
+{
+    "Src": {
+        "type": "region",
+        "start": 1,
+        "end": 1439,
+        "ID": "PX230020.1:1..1439",
+        "Dbxref": "taxon:11320",
+        "Name": "6",
+        "collection-date": "16-Mar-2021",
+        "country": "Australia: Darwin",
+        "gbkey": "Src",
+        "isolate": "6",
+        "mol_type": "viral cRNA",
+        "nat-host": "Homo sapiens",
+        "segment": "6",
+        "serotype": "H3N2",
+        "strain": "A/Darwin/6/2021",
+        "species": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320",
+        "accession": "PX230020.1"
+    },
+    "gene-NA": {
+        "type": "gene",
+        "start": 8,
+        "end": 1417,
+        "ID": "gene-NA",
+        "Name": "NA",
+        "gbkey": "Gene",
+        "gene": "NA",
+        "gene_biotype": "protein_coding"
+    },
+    "NA": {
+        "type": "CDS",
+        "start": 8,
+        "end": 1417,
+        "ID": "cds-XZO11151.1",
+        "Parent": "gene-NA",
+        "Dbxref": "NCBI_GP:XZO11151.1",
+        "Name": "XZO11151.1",
+        "gbkey": "CDS",
+        "gene": "NA",
+        "product": "neuraminidase",
+        "protein_id": "XZO11151.1",
+        "aa_start": 1,
+        "aa_end": 469,
+        "protein_alias": [
+            "NA"
+        ],
+        "color": "rgba(96, 170, 158, 1)"
+    },
+    "INTERGENIC": {
+        "type": "INTERGENIC",
+        "color": "rgb(128,128,128)"
+    }
+}

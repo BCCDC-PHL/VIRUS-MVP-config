@@ -1,0 +1,99 @@
+{
+    "Src": {
+        "type": "region",
+        "start": 1,
+        "end": 838,
+        "ID": "PX230023.1:1..838",
+        "Dbxref": "taxon:11320",
+        "Name": "8",
+        "collection-date": "16-Mar-2021",
+        "country": "Australia: Darwin",
+        "gbkey": "Src",
+        "isolate": "6",
+        "mol_type": "viral cRNA",
+        "nat-host": "Homo sapiens",
+        "segment": "8",
+        "serotype": "H3N2",
+        "strain": "A/Darwin/6/2021",
+        "species": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320",
+        "accession": "PX230023.1"
+    },
+    "gene-NEP": {
+        "type": "gene",
+        "start": 1,
+        "end": 838,
+        "ID": "gene-NEP",
+        "Name": "NEP",
+        "gbkey": "Gene",
+        "gene": "NEP",
+        "gene_biotype": "protein_coding",
+        "gene_synonym": "NS2"
+    },
+    "nuclear export protein": {
+        "type": "CDS",
+        "start": 1,
+        "end": 30,
+        "ID": "cds-XZO11155.1",
+        "Parent": "gene-NEP",
+        "Dbxref": "NCBI_GP:XZO11155.1",
+        "Name": "XZO11155.1",
+        "Note": "nonstructural protein 2",
+        "gbkey": "CDS",
+        "gene": "NEP",
+        "product": "nuclear export protein",
+        "protein_id": "XZO11155.1",
+        "aa_start": 1,
+        "aa_end": 9,
+        "color": "rgba(217, 173, 60, 1)"
+    },
+    "nuclear export protein-i": {
+        "type": "CDS",
+        "start": 503,
+        "end": 838,
+        "ID": "cds-XZO11155.1",
+        "Parent": "gene-NEP",
+        "Dbxref": "NCBI_GP:XZO11155.1",
+        "Name": "XZO11155.1",
+        "Note": "nonstructural protein 2",
+        "gbkey": "CDS",
+        "gene": "NEP",
+        "product": "nuclear export protein-i",
+        "protein_id": "XZO11155.1",
+        "aa_start": 1,
+        "aa_end": 111,
+        "color": "rgba(217, 173, 60, 1)"
+    },
+    "gene-NS1": {
+        "type": "gene",
+        "start": 1,
+        "end": 693,
+        "ID": "gene-NS1",
+        "Name": "NS1",
+        "gbkey": "Gene",
+        "gene": "NS1",
+        "gene_biotype": "protein_coding"
+    },
+    "NS1": {
+        "type": "CDS",
+        "start": 1,
+        "end": 693,
+        "ID": "cds-XZO11154.1",
+        "Parent": "gene-NS1",
+        "Dbxref": "NCBI_GP:XZO11154.1",
+        "Name": "XZO11154.1",
+        "gbkey": "CDS",
+        "gene": "NS1",
+        "product": "nonstructural protein 1",
+        "protein_id": "XZO11154.1",
+        "aa_start": 1,
+        "aa_end": 230,
+        "protein_alias": [
+            "NS1"
+        ],
+        "color": "rgba(217, 173, 60, 1)"
+    },
+    "INTERGENIC": {
+        "type": "INTERGENIC",
+        "color": "rgb(128,128,128)"
+    }
+}

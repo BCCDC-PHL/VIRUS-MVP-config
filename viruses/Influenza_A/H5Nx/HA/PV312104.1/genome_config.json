@@ -1,0 +1,96 @@
+{
+    "Src": {
+        "type": "region",
+        "start": 1,
+        "end": 1704,
+        "ID": "PV312104.1:1..1704",
+        "Dbxref": "taxon:11320",
+        "Name": "4",
+        "collection-date": "2021-11-15",
+        "country": "Canada: NL",
+        "gbkey": "Src",
+        "isolate": "FAV-0033-1-2021",
+        "isolation-source": "swab",
+        "mol_type": "viral cRNA",
+        "nat-host": "Fancy Chicken",
+        "segment": "4",
+        "serotype": "H5N1",
+        "strain": "A/Fancy chicken/NL/FAV-0033-1-2021/2021",
+        "species": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320",
+        "accession": "PV312104.1"
+    },
+    "gene-HA": {
+        "type": "gene",
+        "start": 1,
+        "end": 1704,
+        "ID": "gene-HA",
+        "Name": "HA",
+        "gbkey": "Gene",
+        "gene": "HA",
+        "gene_biotype": "protein_coding"
+    },
+    "HA": {
+        "type": "CDS",
+        "start": 1,
+        "end": 1704,
+        "ID": "cds-XQD89244.1",
+        "Parent": "gene-HA",
+        "Dbxref": "NCBI_GP:XQD89244.1",
+        "Name": "XQD89244.1",
+        "gbkey": "CDS",
+        "gene": "HA",
+        "product": "hemagglutinin",
+        "protein_id": "XQD89244.1",
+        "aa_start": 1,
+        "aa_end": 567,
+        "protein_alias": [
+            "HA"
+        ],
+        "color": "rgba(80, 152, 186, 1)"
+    },
+    "id-XQD89244.1:1..16": {
+        "type": "signal_peptide_region_of_CDS",
+        "start": 1,
+        "end": 48,
+        "ID": "id-XQD89244.1:1..16",
+        "Parent": "cds-XQD89244.1",
+        "gbkey": "Prot",
+        "aa_start": 1,
+        "aa_end": 16,
+        "color": "rgba(96, 170, 158, 1)"
+    },
+    "HA1": {
+        "type": "mature_protein_region_of_CDS",
+        "start": 49,
+        "end": 1035,
+        "ID": "id-XQD89244.1:17..345",
+        "Parent": "cds-XQD89244.1",
+        "gbkey": "Prot",
+        "product": "HA1",
+        "aa_start": 17,
+        "aa_end": 345,
+        "protein_alias": [
+            "HA1"
+        ],
+        "color": "rgba(217, 173, 60, 1)"
+    },
+    "HA2": {
+        "type": "mature_protein_region_of_CDS",
+        "start": 1036,
+        "end": 1701,
+        "ID": "id-XQD89244.1:346..567",
+        "Parent": "cds-XQD89244.1",
+        "gbkey": "Prot",
+        "product": "HA2",
+        "aa_start": 346,
+        "aa_end": 567,
+        "protein_alias": [
+            "HA2"
+        ],
+        "color": "rgba(217, 173, 60, 1)"
+    },
+    "INTERGENIC": {
+        "type": "INTERGENIC",
+        "color": "rgb(128,128,128)"
+    }
+}

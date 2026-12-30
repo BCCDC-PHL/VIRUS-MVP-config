@@ -1,0 +1,9 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region PX230022.1 1 1497
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320
+PX230022.1	Genbank	region	1	1497	.	+	.	ID=PX230022.1:1..1497;Dbxref=taxon:11320;Name=5;collection-date=16-Mar-2021;country=Australia: Darwin;gbkey=Src;isolate=6;mol_type=viral cRNA;nat-host=Homo sapiens;segment=5;serotype=H3N2;strain=A/Darwin/6/2021
+PX230022.1	Genbank	gene	1	1497	.	+	.	ID=gene-NP;Name=NP;gbkey=Gene;gene=NP;gene_biotype=protein_coding
+PX230022.1	Genbank	CDS	1	1497	.	+	0	ID=cds-XZO11153.1;Parent=gene-NP;Dbxref=NCBI_GP:XZO11153.1;Name=XZO11153.1;gbkey=CDS;gene=NP;product=nucleocapsid protein;protein_id=XZO11153.1
+

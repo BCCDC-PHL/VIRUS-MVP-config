@@ -1,0 +1,12 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region PV312104.1 1 1704
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320
+PV312104.1	Genbank	region	1	1704	.	+	.	ID=PV312104.1:1..1704;Dbxref=taxon:11320;Name=4;collection-date=2021-11-15;country=Canada: NL;gbkey=Src;isolate=FAV-0033-1-2021;isolation-source=swab;mol_type=viral cRNA;nat-host=Fancy Chicken;segment=4;serotype=H5N1;strain=A/Fancy chicken/NL/FAV-0033-1-2021/2021
+PV312104.1	Genbank	gene	1	1704	.	+	.	ID=gene-HA;Name=HA;gbkey=Gene;gene=HA;gene_biotype=protein_coding
+PV312104.1	Genbank	CDS	1	1704	.	+	0	ID=cds-XQD89244.1;Parent=gene-HA;Dbxref=NCBI_GP:XQD89244.1;Name=XQD89244.1;gbkey=CDS;gene=HA;product=hemagglutinin;protein_id=XQD89244.1
+PV312104.1	Genbank	signal_peptide_region_of_CDS	1	48	.	+	.	ID=id-XQD89244.1:1..16;Parent=cds-XQD89244.1;gbkey=Prot
+PV312104.1	Genbank	mature_protein_region_of_CDS	49	1035	.	+	.	ID=id-XQD89244.1:17..345;Parent=cds-XQD89244.1;gbkey=Prot;product=HA1
+PV312104.1	Genbank	mature_protein_region_of_CDS	1036	1701	.	+	.	ID=id-XQD89244.1:346..567;Parent=cds-XQD89244.1;gbkey=Prot;product=HA2
+

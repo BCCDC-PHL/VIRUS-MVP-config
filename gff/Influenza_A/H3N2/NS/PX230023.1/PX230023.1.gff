@@ -1,0 +1,12 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region PX230023.1 1 838
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320
+PX230023.1	Genbank	region	1	838	.	+	.	ID=PX230023.1:1..838;Dbxref=taxon:11320;Name=8;collection-date=16-Mar-2021;country=Australia: Darwin;gbkey=Src;isolate=6;mol_type=viral cRNA;nat-host=Homo sapiens;segment=8;serotype=H3N2;strain=A/Darwin/6/2021
+PX230023.1	Genbank	gene	1	838	.	+	.	ID=gene-NEP;Name=NEP;gbkey=Gene;gene=NEP;gene_biotype=protein_coding;gene_synonym=NS2
+PX230023.1	Genbank	CDS	1	30	.	+	0	ID=cds-XZO11155.1;Parent=gene-NEP;Dbxref=NCBI_GP:XZO11155.1;Name=XZO11155.1;Note=nonstructural protein 2;gbkey=CDS;gene=NEP;product=nuclear export protein;protein_id=XZO11155.1
+PX230023.1	Genbank	CDS	503	838	.	+	0	ID=cds-XZO11155.1;Parent=gene-NEP;Dbxref=NCBI_GP:XZO11155.1;Name=XZO11155.1;Note=nonstructural protein 2;gbkey=CDS;gene=NEP;product=nuclear export protein;protein_id=XZO11155.1
+PX230023.1	Genbank	gene	1	693	.	+	.	ID=gene-NS1;Name=NS1;gbkey=Gene;gene=NS1;gene_biotype=protein_coding
+PX230023.1	Genbank	CDS	1	693	.	+	0	ID=cds-XZO11154.1;Parent=gene-NS1;Dbxref=NCBI_GP:XZO11154.1;Name=XZO11154.1;gbkey=CDS;gene=NS1;product=nonstructural protein 1;protein_id=XZO11154.1
+

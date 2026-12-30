@@ -46,6 +46,12 @@ VIRUS-MVP-config/
 
 ---
 
+## Documentation
+
+- [Adding a reference genome: FASTA, GFF, and genome config](docs/REFERENCE_GENOME_WORKFLOW.md)
+
+---
+
 ## Usage
 
 ### Clone the repository

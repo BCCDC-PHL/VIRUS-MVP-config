@@ -1,0 +1,54 @@
+{
+    "Src": {
+        "type": "region",
+        "start": 1,
+        "end": 2280,
+        "ID": "PX230026.1:1..2280",
+        "Dbxref": "taxon:11320",
+        "Name": "1",
+        "collection-date": "16-Mar-2021",
+        "country": "Australia: Darwin",
+        "gbkey": "Src",
+        "isolate": "6",
+        "mol_type": "viral cRNA",
+        "nat-host": "Homo sapiens",
+        "segment": "1",
+        "serotype": "H3N2",
+        "strain": "A/Darwin/6/2021",
+        "species": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320",
+        "accession": "PX230026.1"
+    },
+    "gene-PB2": {
+        "type": "gene",
+        "start": 1,
+        "end": 2280,
+        "ID": "gene-PB2",
+        "Name": "PB2",
+        "gbkey": "Gene",
+        "gene": "PB2",
+        "gene_biotype": "protein_coding"
+    },
+    "PB2": {
+        "type": "CDS",
+        "start": 1,
+        "end": 2280,
+        "ID": "cds-XZO11160.1",
+        "Parent": "gene-PB2",
+        "Dbxref": "NCBI_GP:XZO11160.1",
+        "Name": "XZO11160.1",
+        "gbkey": "CDS",
+        "gene": "PB2",
+        "product": "polymerase PB2",
+        "protein_id": "XZO11160.1",
+        "aa_start": 1,
+        "aa_end": 759,
+        "protein_alias": [
+            "PB2"
+        ],
+        "color": "rgba(96, 170, 158, 1)"
+    },
+    "INTERGENIC": {
+        "type": "INTERGENIC",
+        "color": "rgb(128,128,128)"
+    }
+}

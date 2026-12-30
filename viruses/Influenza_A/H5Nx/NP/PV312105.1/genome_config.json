@@ -1,0 +1,55 @@
+{
+    "Src": {
+        "type": "region",
+        "start": 1,
+        "end": 1497,
+        "ID": "PV312105.1:1..1497",
+        "Dbxref": "taxon:11320",
+        "Name": "5",
+        "collection-date": "2021-11-15",
+        "country": "Canada: NL",
+        "gbkey": "Src",
+        "isolate": "FAV-0033-1-2021",
+        "isolation-source": "swab",
+        "mol_type": "viral cRNA",
+        "nat-host": "Fancy Chicken",
+        "segment": "5",
+        "serotype": "H5N1",
+        "strain": "A/Fancy chicken/NL/FAV-0033-1-2021/2021",
+        "species": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320",
+        "accession": "PV312105.1"
+    },
+    "gene-NP": {
+        "type": "gene",
+        "start": 1,
+        "end": 1497,
+        "ID": "gene-NP",
+        "Name": "NP",
+        "gbkey": "Gene",
+        "gene": "NP",
+        "gene_biotype": "protein_coding"
+    },
+    "NP": {
+        "type": "CDS",
+        "start": 1,
+        "end": 1497,
+        "ID": "cds-XQD89245.1",
+        "Parent": "gene-NP",
+        "Dbxref": "NCBI_GP:XQD89245.1",
+        "Name": "XQD89245.1",
+        "gbkey": "CDS",
+        "gene": "NP",
+        "product": "nucleocapsid protein",
+        "protein_id": "XQD89245.1",
+        "aa_start": 1,
+        "aa_end": 498,
+        "protein_alias": [
+            "NP"
+        ],
+        "color": "rgba(96, 170, 158, 1)"
+    },
+    "INTERGENIC": {
+        "type": "INTERGENIC",
+        "color": "rgb(128,128,128)"
+    }
+}

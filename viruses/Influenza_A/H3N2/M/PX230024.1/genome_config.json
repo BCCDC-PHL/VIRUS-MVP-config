@@ -1,0 +1,102 @@
+{
+    "Src": {
+        "type": "region",
+        "start": 1,
+        "end": 982,
+        "ID": "PX230024.1:1..982",
+        "Dbxref": "taxon:11320",
+        "Name": "7",
+        "collection-date": "16-Mar-2021",
+        "country": "Australia: Darwin",
+        "gbkey": "Src",
+        "isolate": "6",
+        "mol_type": "viral cRNA",
+        "nat-host": "Homo sapiens",
+        "segment": "7",
+        "serotype": "H3N2",
+        "strain": "A/Darwin/6/2021",
+        "species": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320",
+        "accession": "PX230024.1"
+    },
+    "gene-M2": {
+        "type": "gene",
+        "start": 1,
+        "end": 982,
+        "ID": "gene-M2",
+        "Name": "M2",
+        "gbkey": "Gene",
+        "gene": "M2",
+        "gene_biotype": "protein_coding"
+    },
+    "M2": {
+        "type": "CDS",
+        "start": 1,
+        "end": 26,
+        "ID": "cds-XZO11157.1",
+        "Parent": "gene-M2",
+        "Dbxref": "NCBI_GP:XZO11157.1",
+        "Name": "XZO11157.1",
+        "gbkey": "CDS",
+        "gene": "M2",
+        "product": "matrix protein 2",
+        "protein_id": "XZO11157.1",
+        "aa_start": 1,
+        "aa_end": 8,
+        "protein_alias": [
+            "M2"
+        ],
+        "color": "rgba(217, 173, 60, 1)"
+    },
+    "M2_1": {
+        "type": "CDS",
+        "start": 715,
+        "end": 982,
+        "ID": "cds-XZO11157.1",
+        "Parent": "gene-M2",
+        "Dbxref": "NCBI_GP:XZO11157.1",
+        "Name": "XZO11157.1",
+        "gbkey": "CDS",
+        "gene": "M2",
+        "product": "matrix protein 2-i",
+        "protein_id": "XZO11157.1",
+        "aa_start": 1,
+        "aa_end": 89,
+        "protein_alias": [
+            "M2"
+        ],
+        "color": "rgba(217, 173, 60, 1)"
+    },
+    "gene-M1": {
+        "type": "gene",
+        "start": 1,
+        "end": 759,
+        "ID": "gene-M1",
+        "Name": "M1",
+        "gbkey": "Gene",
+        "gene": "M1",
+        "gene_biotype": "protein_coding"
+    },
+    "M1": {
+        "type": "CDS",
+        "start": 1,
+        "end": 759,
+        "ID": "cds-XZO11156.1",
+        "Parent": "gene-M1",
+        "Dbxref": "NCBI_GP:XZO11156.1",
+        "Name": "XZO11156.1",
+        "gbkey": "CDS",
+        "gene": "M1",
+        "product": "matrix protein 1",
+        "protein_id": "XZO11156.1",
+        "aa_start": 1,
+        "aa_end": 252,
+        "protein_alias": [
+            "M1"
+        ],
+        "color": "rgba(217, 173, 60, 1)"
+    },
+    "INTERGENIC": {
+        "type": "INTERGENIC",
+        "color": "rgb(128,128,128)"
+    }
+}

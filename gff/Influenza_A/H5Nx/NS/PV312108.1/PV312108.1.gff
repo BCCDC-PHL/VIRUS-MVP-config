@@ -1,0 +1,12 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region PV312108.1 1 838
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=11320
+PV312108.1	Genbank	region	1	838	.	+	.	ID=PV312108.1:1..838;Dbxref=taxon:11320;Name=8;collection-date=2021-11-15;country=Canada: NL;gbkey=Src;isolate=FAV-0033-1-2021;isolation-source=swab;mol_type=viral cRNA;nat-host=Fancy Chicken;segment=8;serotype=H5N1;strain=A/Fancy chicken/NL/FAV-0033-1-2021/2021
+PV312108.1	Genbank	gene	1	838	.	+	.	ID=gene-NEP;Name=NEP;gbkey=Gene;gene=NEP;gene_biotype=protein_coding;gene_synonym=NS2
+PV312108.1	Genbank	CDS	1	30	.	+	0	ID=cds-XQD89250.1;Parent=gene-NEP;Dbxref=NCBI_GP:XQD89250.1;Name=XQD89250.1;Note=nonstructural protein 2;gbkey=CDS;gene=NEP;product=nuclear export protein;protein_id=XQD89250.1
+PV312108.1	Genbank	CDS	503	838	.	+	0	ID=cds-XQD89250.1;Parent=gene-NEP;Dbxref=NCBI_GP:XQD89250.1;Name=XQD89250.1;Note=nonstructural protein 2;gbkey=CDS;gene=NEP;product=nuclear export protein;protein_id=XQD89250.1
+PV312108.1	Genbank	gene	1	693	.	+	.	ID=gene-NS1;Name=NS1;gbkey=Gene;gene=NS1;gene_biotype=protein_coding
+PV312108.1	Genbank	CDS	1	693	.	+	0	ID=cds-XQD89249.1;Parent=gene-NS1;Dbxref=NCBI_GP:XQD89249.1;Name=XQD89249.1;gbkey=CDS;gene=NS1;product=nonstructural protein 1;protein_id=XQD89249.1
+
