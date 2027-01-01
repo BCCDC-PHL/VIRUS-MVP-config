@@ -140,7 +140,8 @@
         },    
         "H5Nx": {
             "PB2": {
-                "polymerase": ["PB2"]
+                "polymerase": ["PB2"],
+                "polymerase PB2": ["PB2"]
             },
             "PB1": {
                 "polymerase": ["PB1"],

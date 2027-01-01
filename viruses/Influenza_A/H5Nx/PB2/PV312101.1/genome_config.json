@@ -29,7 +29,7 @@
         "gene": "PB2",
         "gene_biotype": "protein_coding"
     },
-    "polymerase PB2": {
+    "PB2": {
         "type": "CDS",
         "start": 1,
         "end": 2280,
@@ -43,6 +43,9 @@
         "protein_id": "XQD89239.1",
         "aa_start": 1,
         "aa_end": 759,
+        "protein_alias": [
+            "PB2"
+        ],
         "color": "rgba(96, 170, 158, 1)"
     },
     "INTERGENIC": {
